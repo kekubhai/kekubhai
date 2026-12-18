@@ -7,9 +7,9 @@
 **Open source**: AI agent security challenges in [OWASP WrongSecrets](https://github.com/OWASP/wrongsecrets), plus merged PRs in [Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator), [Plane](https://github.com/makeplane/plane), [mcp-use](https://github.com/mcp-use/mcp-use) and [Modelence](https://github.com/modelence/modelence).
 
 <!-- HERO:START -->
-![Hero](https://images.unsplash.com/photo-1785595440403-0daffbad47d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDUzNDI2fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NDgzNDE0fA&ixlib=rb-4.1.0&q=80&w=1080?auto=format&fit=crop&w=1200&q=80)
+![Hero](https://images.unsplash.com/photo-1590608897129-79da98d15969?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDUzNDI2fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NTY3NjA2fA&ixlib=rb-4.1.0&q=80&w=1080?auto=format&fit=crop&w=1200&q=80)
 
-<sub>Today's image: <a href="https://unsplash.com/photos/hand-typing-on-laptop-keyboard-beside-a-camera-y1j3j8u706E">Evgeniy Bezkorovayniy</a> on Unsplash · Updated December 17, 2026</sub>
+<sub>Today's image: <a href="https://unsplash.com/photos/silver-imac-on-brown-wooden-desk-webyw4NsFPg">Andy Holmes</a> on Unsplash · Updated December 18, 2026</sub>
 <!-- HERO:END -->
 
 <!-- CODE_STATS:START --> *Code footprint: 1 Python · 0 JS · 0 TS · 0 Solidity* <!-- CODE_STATS:END -->
